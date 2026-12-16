@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsKawaii: string
 {
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:a-arrow-down */
+    case AArrowDown = 'withicons-kawaii:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:a-arrow-up */
+    case AArrowUp = 'withicons-kawaii:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:a-large-small */
     case ALargeSmall = 'withicons-kawaii:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:abacus */
+    case Abacus = 'withicons-kawaii:abacus';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:accessibility */
     case Accessibility = 'withicons-kawaii:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:alarm-clock-off */
     case AlarmClockOff = 'withicons-kawaii:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-kawaii:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:alert-circle */
     case AlertCircle = 'withicons-kawaii:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:angry */
     case Angry = 'withicons-kawaii:angry';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:ant */
+    case Ant = 'withicons-kawaii:ant';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:aperture */
     case Aperture = 'withicons-kawaii:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:armchair */
     case Armchair = 'withicons-kawaii:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:arrow-big-down */
+    case ArrowBigDown = 'withicons-kawaii:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:arrow-big-left */
+    case ArrowBigLeft = 'withicons-kawaii:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:arrow-big-right */
+    case ArrowBigRight = 'withicons-kawaii:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:arrow-big-up */
     case ArrowBigUp = 'withicons-kawaii:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-kawaii:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:arrow-down-up */
+    case ArrowDownUp = 'withicons-kawaii:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:arrow-left */
     case ArrowLeft = 'withicons-kawaii:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:arrow-right */
     case ArrowRight = 'withicons-kawaii:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:arrow-right-left */
+    case ArrowRightLeft = 'withicons-kawaii:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-kawaii:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-kawaii:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:avocado */
+    case Avocado = 'withicons-kawaii:avocado';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:award */
     case Award = 'withicons-kawaii:award';
 
@@ -298,14 +331,26 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-kawaii:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:badge-help */
+    case BadgeHelp = 'withicons-kawaii:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:badge-info */
     case BadgeInfo = 'withicons-kawaii:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:badge-minus */
+    case BadgeMinus = 'withicons-kawaii:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:badge-percent */
     case BadgePercent = 'withicons-kawaii:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:badge-plus */
+    case BadgePlus = 'withicons-kawaii:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:badge-x */
     case BadgeX = 'withicons-kawaii:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:baggage-claim */
+    case BaggageClaim = 'withicons-kawaii:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:baguette */
     case Baguette = 'withicons-kawaii:baguette';
@@ -327,6 +372,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:banknote */
     case Banknote = 'withicons-kawaii:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-kawaii:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:barcode */
     case Barcode = 'withicons-kawaii:barcode';
@@ -363,6 +411,12 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:bed */
     case Bed = 'withicons-kawaii:bed';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:bed-double */
+    case BedDouble = 'withicons-kawaii:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:bed-single */
+    case BedSingle = 'withicons-kawaii:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:bee */
     case Bee = 'withicons-kawaii:bee';
@@ -412,11 +466,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:black-cat */
     case BlackCat = 'withicons-kawaii:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:blinds */
+    case Blinds = 'withicons-kawaii:blinds';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:blocks */
     case Blocks = 'withicons-kawaii:blocks';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:bluetooth */
     case Bluetooth = 'withicons-kawaii:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:bluetooth-connected */
+    case BluetoothConnected = 'withicons-kawaii:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:bluetooth-off */
     case BluetoothOff = 'withicons-kawaii:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:book */
     case Book = 'withicons-kawaii:book';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:book-heart */
+    case BookHeart = 'withicons-kawaii:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:book-marked */
     case BookMarked = 'withicons-kawaii:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:boxes */
     case Boxes = 'withicons-kawaii:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:boxing-glove */
+    case BoxingGlove = 'withicons-kawaii:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:braces */
     case Braces = 'withicons-kawaii:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:briefcase-medical */
     case BriefcaseMedical = 'withicons-kawaii:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:bring-to-front */
+    case BringToFront = 'withicons-kawaii:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:broom */
     case Broom = 'withicons-kawaii:broom';
@@ -517,11 +586,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cable */
     case Cable = 'withicons-kawaii:cable';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cable-car */
+    case CableCar = 'withicons-kawaii:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cactus */
     case Cactus = 'withicons-kawaii:cactus';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cake */
     case Cake = 'withicons-kawaii:cake';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cake-slice */
+    case CakeSlice = 'withicons-kawaii:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:calculator */
     case Calculator = 'withicons-kawaii:calculator';
@@ -535,8 +610,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:calendar-clock */
     case CalendarClock = 'withicons-kawaii:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:calendar-cog */
+    case CalendarCog = 'withicons-kawaii:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:calendar-dates */
+    case CalendarDates = 'withicons-kawaii:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:calendar-days */
     case CalendarDays = 'withicons-kawaii:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:calendar-fold */
+    case CalendarFold = 'withicons-kawaii:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:calendar-heart */
     case CalendarHeart = 'withicons-kawaii:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:camera-off */
     case CameraOff = 'withicons-kawaii:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:camera-plus */
+    case CameraPlus = 'withicons-kawaii:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:candy */
     case Candy = 'withicons-kawaii:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:car-front */
     case CarFront = 'withicons-kawaii:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:caravan */
+    case Caravan = 'withicons-kawaii:caravan';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:carrot */
     case Carrot = 'withicons-kawaii:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cash-register */
     case CashRegister = 'withicons-kawaii:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cassette-tape */
+    case CassetteTape = 'withicons-kawaii:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cast */
     case Cast = 'withicons-kawaii:cast';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:castle */
+    case Castle = 'withicons-kawaii:castle';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cat */
     case Cat = 'withicons-kawaii:cat';
@@ -634,6 +730,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-kawaii:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chart-bubble */
+    case ChartBubble = 'withicons-kawaii:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chart-candlestick */
     case ChartCandlestick = 'withicons-kawaii:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chart-gantt */
     case ChartGantt = 'withicons-kawaii:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chart-histogram */
+    case ChartHistogram = 'withicons-kawaii:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chart-line */
     case ChartLine = 'withicons-kawaii:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chart-pie */
     case ChartPie = 'withicons-kawaii:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chart-radar */
+    case ChartRadar = 'withicons-kawaii:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chart-scatter */
     case ChartScatter = 'withicons-kawaii:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chart-spline */
     case ChartSpline = 'withicons-kawaii:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chart-treemap */
+    case ChartTreemap = 'withicons-kawaii:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chart-waterfall */
+    case ChartWaterfall = 'withicons-kawaii:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:check */
     case Check = 'withicons-kawaii:check';
@@ -717,6 +828,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chevrons-up-down */
     case ChevronsUpDown = 'withicons-kawaii:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chili */
+    case Chili = 'withicons-kawaii:chili';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:chinese-knot */
     case ChineseKnot = 'withicons-kawaii:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:clock-check */
     case ClockCheck = 'withicons-kawaii:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:clock-plus */
+    case ClockPlus = 'withicons-kawaii:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:close */
     case Close = 'withicons-kawaii:close';
 
@@ -853,8 +970,14 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cloud-lightning */
     case CloudLightning = 'withicons-kawaii:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cloud-lock */
+    case CloudLock = 'withicons-kawaii:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cloud-moon */
     case CloudMoon = 'withicons-kawaii:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-kawaii:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cloud-off */
     case CloudOff = 'withicons-kawaii:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:contact */
     case Contact = 'withicons-kawaii:contact';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:contact-round */
+    case ContactRound = 'withicons-kawaii:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:contactless */
     case Contactless = 'withicons-kawaii:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:copy-check */
     case CopyCheck = 'withicons-kawaii:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:copy-plus */
+    case CopyPlus = 'withicons-kawaii:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:corner-down-left */
     case CornerDownLeft = 'withicons-kawaii:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:corner-up-right */
     case CornerUpRight = 'withicons-kawaii:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cow */
+    case Cow = 'withicons-kawaii:cow';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:cpu */
     case Cpu = 'withicons-kawaii:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:crown */
     case Crown = 'withicons-kawaii:crown';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:crutch */
+    case Crutch = 'withicons-kawaii:crutch';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:crystal-ball */
     case CrystalBall = 'withicons-kawaii:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:dollar-sign */
     case DollarSign = 'withicons-kawaii:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:dolphin */
+    case Dolphin = 'withicons-kawaii:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:donut */
     case Donut = 'withicons-kawaii:donut';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:door-closed */
     case DoorClosed = 'withicons-kawaii:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:door-lock */
+    case DoorLock = 'withicons-kawaii:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:door-open */
     case DoorOpen = 'withicons-kawaii:door-open';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:download */
     case Download = 'withicons-kawaii:download';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:drafting-compass */
+    case DraftingCompass = 'withicons-kawaii:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:drag-handle */
     case DragHandle = 'withicons-kawaii:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:droplet */
     case Droplet = 'withicons-kawaii:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:droplet-off */
+    case DropletOff = 'withicons-kawaii:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:droplets */
     case Droplets = 'withicons-kawaii:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:egg */
     case Egg = 'withicons-kawaii:egg';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:egg-fried */
+    case EggFried = 'withicons-kawaii:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:elephant */
+    case Elephant = 'withicons-kawaii:elephant';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:eraser */
     case Eraser = 'withicons-kawaii:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:fence */
     case Fence = 'withicons-kawaii:fence';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:ferris-wheel */
+    case FerrisWheel = 'withicons-kawaii:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file */
     case File = 'withicons-kawaii:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-audio */
     case FileAudio = 'withicons-kawaii:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-badge */
+    case FileBadge = 'withicons-kawaii:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-box */
+    case FileBox = 'withicons-kawaii:file-box';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-chart */
     case FileChart = 'withicons-kawaii:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-down */
     case FileDown = 'withicons-kawaii:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-heart */
+    case FileHeart = 'withicons-kawaii:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-image */
     case FileImage = 'withicons-kawaii:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-json */
     case FileJson = 'withicons-kawaii:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-key */
+    case FileKey = 'withicons-kawaii:file-key';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-lock */
     case FileLock = 'withicons-kawaii:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-question */
     case FileQuestion = 'withicons-kawaii:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-scan */
+    case FileScan = 'withicons-kawaii:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-search */
     case FileSearch = 'withicons-kawaii:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-signature */
+    case FileSignature = 'withicons-kawaii:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-spreadsheet */
     case FileSpreadsheet = 'withicons-kawaii:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-symlink */
+    case FileSymlink = 'withicons-kawaii:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-terminal */
+    case FileTerminal = 'withicons-kawaii:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-text */
     case FileText = 'withicons-kawaii:file-text';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-up */
     case FileUp = 'withicons-kawaii:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-user */
+    case FileUser = 'withicons-kawaii:file-user';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:file-video */
     case FileVideo = 'withicons-kawaii:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:fingerprint */
     case Fingerprint = 'withicons-kawaii:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:fire-extinguisher */
+    case FireExtinguisher = 'withicons-kawaii:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:firecracker */
     case Firecracker = 'withicons-kawaii:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:fish */
     case Fish = 'withicons-kawaii:fish';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:fishing-rod */
+    case FishingRod = 'withicons-kawaii:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:flag */
     case Flag = 'withicons-kawaii:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:flask-conical */
     case FlaskConical = 'withicons-kawaii:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:flask-round */
+    case FlaskRound = 'withicons-kawaii:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:flip-horizontal */
     case FlipHorizontal = 'withicons-kawaii:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:flower */
     case Flower = 'withicons-kawaii:flower';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:flower-2 */
+    case Flower_2 = 'withicons-kawaii:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder */
     case Folder = 'withicons-kawaii:folder';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-archive */
+    case FolderArchive = 'withicons-kawaii:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-check */
     case FolderCheck = 'withicons-kawaii:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-closed */
+    case FolderClosed = 'withicons-kawaii:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-code */
+    case FolderCode = 'withicons-kawaii:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-cog */
+    case FolderCog = 'withicons-kawaii:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-down */
     case FolderDown = 'withicons-kawaii:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-git */
+    case FolderGit = 'withicons-kawaii:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-heart */
+    case FolderHeart = 'withicons-kawaii:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-input */
+    case FolderInput = 'withicons-kawaii:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-kanban */
+    case FolderKanban = 'withicons-kawaii:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-key */
+    case FolderKey = 'withicons-kawaii:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-lock */
     case FolderLock = 'withicons-kawaii:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-open */
     case FolderOpen = 'withicons-kawaii:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-output */
+    case FolderOutput = 'withicons-kawaii:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-pen */
+    case FolderPen = 'withicons-kawaii:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-plus */
     case FolderPlus = 'withicons-kawaii:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-search */
     case FolderSearch = 'withicons-kawaii:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-sync */
+    case FolderSync = 'withicons-kawaii:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:folder-tree */
     case FolderTree = 'withicons-kawaii:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:footprints */
     case Footprints = 'withicons-kawaii:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:forklift */
+    case Forklift = 'withicons-kawaii:forklift';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:forward */
     case Forward = 'withicons-kawaii:forward';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:french-fries */
+    case FrenchFries = 'withicons-kawaii:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:frown */
     case Frown = 'withicons-kawaii:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:git-branch-plus */
     case GitBranchPlus = 'withicons-kawaii:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:git-cherry-pick */
+    case GitCherryPick = 'withicons-kawaii:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:git-commit */
     case GitCommit = 'withicons-kawaii:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:grid-2x2 */
     case Grid_2x2 = 'withicons-kawaii:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:grid-3x3 */
+    case Grid_3x3 = 'withicons-kawaii:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:grip-horizontal */
     case GripHorizontal = 'withicons-kawaii:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:gulal */
     case Gulal = 'withicons-kawaii:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:ham */
+    case Ham = 'withicons-kawaii:ham';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hammer */
     case Hammer = 'withicons-kawaii:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hand-coins */
     case HandCoins = 'withicons-kawaii:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hand-grab */
+    case HandGrab = 'withicons-kawaii:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hand-heart */
     case HandHeart = 'withicons-kawaii:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hand-helping */
+    case HandHelping = 'withicons-kawaii:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hand-metal */
+    case HandMetal = 'withicons-kawaii:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hand-sanitizer */
+    case HandSanitizer = 'withicons-kawaii:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:handshake */
     case Handshake = 'withicons-kawaii:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:heading-3 */
     case Heading_3 = 'withicons-kawaii:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:heading-4 */
+    case Heading_4 = 'withicons-kawaii:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:headphones */
     case Headphones = 'withicons-kawaii:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:history */
     case History = 'withicons-kawaii:history';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hockey */
+    case Hockey = 'withicons-kawaii:hockey';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:holi-splash */
     case HoliSplash = 'withicons-kawaii:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hospital */
     case Hospital = 'withicons-kawaii:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hospital-bed */
+    case HospitalBed = 'withicons-kawaii:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hot-cocoa */
     case HotCocoa = 'withicons-kawaii:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hot-dog */
+    case HotDog = 'withicons-kawaii:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:hotel */
     case Hotel = 'withicons-kawaii:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:ice-cream */
     case IceCream = 'withicons-kawaii:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-kawaii:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:id-card */
     case IdCard = 'withicons-kawaii:id-card';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:image */
     case Image = 'withicons-kawaii:image';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:image-down */
+    case ImageDown = 'withicons-kawaii:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:image-minus */
+    case ImageMinus = 'withicons-kawaii:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:image-off */
     case ImageOff = 'withicons-kawaii:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:image-play */
+    case ImagePlay = 'withicons-kawaii:image-play';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:image-plus */
     case ImagePlus = 'withicons-kawaii:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:image-sparkles */
     case ImageSparkles = 'withicons-kawaii:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:image-up */
+    case ImageUp = 'withicons-kawaii:image-up';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:images */
     case Images = 'withicons-kawaii:images';
@@ -1537,6 +1822,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:info-circle */
     case InfoCircle = 'withicons-kawaii:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:iron */
+    case Iron = 'withicons-kawaii:iron';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:italic */
     case Italic = 'withicons-kawaii:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:kanban */
     case Kanban = 'withicons-kawaii:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:kayak */
+    case Kayak = 'withicons-kawaii:kayak';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:key */
     case Key = 'withicons-kawaii:key';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:key-round */
     case KeyRound = 'withicons-kawaii:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:key-square */
+    case KeySquare = 'withicons-kawaii:key-square';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:keyboard */
     case Keyboard = 'withicons-kawaii:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:keyboard-off */
+    case KeyboardOff = 'withicons-kawaii:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:kite */
     case Kite = 'withicons-kawaii:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:laddoo */
     case Laddoo = 'withicons-kawaii:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:ladybug */
+    case Ladybug = 'withicons-kawaii:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:lamp */
     case Lamp = 'withicons-kawaii:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:lamp-ceiling */
+    case LampCeiling = 'withicons-kawaii:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:lamp-desk */
     case LampDesk = 'withicons-kawaii:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:lamp-floor */
+    case LampFloor = 'withicons-kawaii:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:landmark */
     case Landmark = 'withicons-kawaii:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:layout-list */
     case LayoutList = 'withicons-kawaii:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-kawaii:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:layout-template */
     case LayoutTemplate = 'withicons-kawaii:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:leaf */
     case Leaf = 'withicons-kawaii:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:leafy-green */
+    case LeafyGreen = 'withicons-kawaii:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:library */
     case Library = 'withicons-kawaii:library';
@@ -1623,6 +1935,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:lightbulb-off */
     case LightbulbOff = 'withicons-kawaii:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:lighthouse */
+    case Lighthouse = 'withicons-kawaii:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:link */
     case Link = 'withicons-kawaii:link';
@@ -1639,6 +1954,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:list-checks */
     case ListChecks = 'withicons-kawaii:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:list-collapse */
+    case ListCollapse = 'withicons-kawaii:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:list-filter */
     case ListFilter = 'withicons-kawaii:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:list-plus */
     case ListPlus = 'withicons-kawaii:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:list-start */
+    case ListStart = 'withicons-kawaii:list-start';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:list-todo */
     case ListTodo = 'withicons-kawaii:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:list-tree */
     case ListTree = 'withicons-kawaii:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:list-video */
+    case ListVideo = 'withicons-kawaii:list-video';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:list-x */
     case ListX = 'withicons-kawaii:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:loader-circle */
     case LoaderCircle = 'withicons-kawaii:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-kawaii:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:locate-fixed */
     case LocateFixed = 'withicons-kawaii:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:lunar-drum */
     case LunarDrum = 'withicons-kawaii:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:lungs */
+    case Lungs = 'withicons-kawaii:lungs';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:magnet */
     case Magnet = 'withicons-kawaii:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:map-pin-check */
     case MapPinCheck = 'withicons-kawaii:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:map-pin-house */
+    case MapPinHouse = 'withicons-kawaii:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:map-pin-off */
     case MapPinOff = 'withicons-kawaii:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:map-pin-plus */
     case MapPinPlus = 'withicons-kawaii:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:map-pinned */
+    case MapPinned = 'withicons-kawaii:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:marigold */
     case Marigold = 'withicons-kawaii:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:megaphone */
     case Megaphone = 'withicons-kawaii:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:megaphone-off */
+    case MegaphoneOff = 'withicons-kawaii:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:meh */
     case Meh = 'withicons-kawaii:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-circle-more */
     case MessageCircleMore = 'withicons-kawaii:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-circle-off */
+    case MessageCircleOff = 'withicons-kawaii:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-circle-plus */
     case MessageCirclePlus = 'withicons-kawaii:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-circle-question */
     case MessageCircleQuestion = 'withicons-kawaii:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-circle-reply */
+    case MessageCircleReply = 'withicons-kawaii:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-circle-warning */
+    case MessageCircleWarning = 'withicons-kawaii:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-circle-x */
+    case MessageCircleX = 'withicons-kawaii:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-square */
     case MessageSquare = 'withicons-kawaii:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-square-dot */
     case MessageSquareDot = 'withicons-kawaii:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-square-heart */
+    case MessageSquareHeart = 'withicons-kawaii:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-square-more */
+    case MessageSquareMore = 'withicons-kawaii:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-square-plus */
     case MessageSquarePlus = 'withicons-kawaii:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-square-quote */
+    case MessageSquareQuote = 'withicons-kawaii:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:message-square-text */
     case MessageSquareText = 'withicons-kawaii:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:messages */
     case Messages = 'withicons-kawaii:messages';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:messages-square */
+    case MessagesSquare = 'withicons-kawaii:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:mic-2 */
+    case Mic_2 = 'withicons-kawaii:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:mic-vocal */
     case MicVocal = 'withicons-kawaii:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:monitor */
     case Monitor = 'withicons-kawaii:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:monitor-check */
+    case MonitorCheck = 'withicons-kawaii:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:monitor-off */
     case MonitorOff = 'withicons-kawaii:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:monitor-play */
+    case MonitorPlay = 'withicons-kawaii:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:monitor-smartphone */
     case MonitorSmartphone = 'withicons-kawaii:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:monitor-speaker */
+    case MonitorSpeaker = 'withicons-kawaii:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:moon */
     case Moon = 'withicons-kawaii:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:move */
     case Move = 'withicons-kawaii:move';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:move-diagonal */
+    case MoveDiagonal = 'withicons-kawaii:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:mushroom */
     case Mushroom = 'withicons-kawaii:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:music-note */
     case MusicNote = 'withicons-kawaii:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:music-off */
+    case MusicOff = 'withicons-kawaii:music-off';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:navigation */
     case Navigation = 'withicons-kawaii:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:octagon-x */
     case OctagonX = 'withicons-kawaii:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:octopus */
+    case Octopus = 'withicons-kawaii:octopus';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:oven */
     case Oven = 'withicons-kawaii:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:package-plus */
     case PackagePlus = 'withicons-kawaii:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:package-search */
+    case PackageSearch = 'withicons-kawaii:package-search';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:package-x */
     case PackageX = 'withicons-kawaii:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:panel-bottom */
     case PanelBottom = 'withicons-kawaii:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:panel-left */
+    case PanelLeft = 'withicons-kawaii:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:panel-left-close */
     case PanelLeftClose = 'withicons-kawaii:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:paw-print */
     case PawPrint = 'withicons-kawaii:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:peach */
+    case Peach = 'withicons-kawaii:peach';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:peacock-feather */
     case PeacockFeather = 'withicons-kawaii:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:pear */
+    case Pear = 'withicons-kawaii:pear';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:pen-line */
     case PenLine = 'withicons-kawaii:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:pencil */
     case Pencil = 'withicons-kawaii:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:pencil-off */
+    case PencilOff = 'withicons-kawaii:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:pencil-ruler */
     case PencilRuler = 'withicons-kawaii:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:percent */
     case Percent = 'withicons-kawaii:percent';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:person-cycling */
+    case PersonCycling = 'withicons-kawaii:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:person-dancing */
+    case PersonDancing = 'withicons-kawaii:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:person-running */
     case PersonRunning = 'withicons-kawaii:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:person-swimming */
     case PersonSwimming = 'withicons-kawaii:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:person-walking */
+    case PersonWalking = 'withicons-kawaii:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:phone */
     case Phone = 'withicons-kawaii:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:phone-outgoing */
     case PhoneOutgoing = 'withicons-kawaii:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:phone-plus */
+    case PhonePlus = 'withicons-kawaii:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:piano */
     case Piano = 'withicons-kawaii:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:pin-off */
     case PinOff = 'withicons-kawaii:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:pinata */
+    case Pinata = 'withicons-kawaii:pinata';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:pipette */
     case Pipette = 'withicons-kawaii:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:plum-blossom */
     case PlumBlossom = 'withicons-kawaii:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:plumbob */
+    case Plumbob = 'withicons-kawaii:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:plus */
     case Plus = 'withicons-kawaii:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:popcorn */
     case Popcorn = 'withicons-kawaii:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:postcard */
+    case Postcard = 'withicons-kawaii:postcard';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:potted-plant */
     case PottedPlant = 'withicons-kawaii:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:presentation */
     case Presentation = 'withicons-kawaii:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:pretzel */
+    case Pretzel = 'withicons-kawaii:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:printer */
     case Printer = 'withicons-kawaii:printer';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:printer-check */
+    case PrinterCheck = 'withicons-kawaii:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:projector */
     case Projector = 'withicons-kawaii:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:rangoli-pattern */
     case RangoliPattern = 'withicons-kawaii:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:rat */
+    case Rat = 'withicons-kawaii:rat';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:receipt */
     case Receipt = 'withicons-kawaii:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:redo */
     case Redo = 'withicons-kawaii:redo';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:redo-2 */
+    case Redo_2 = 'withicons-kawaii:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:refresh */
     case Refresh = 'withicons-kawaii:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:rocket */
     case Rocket = 'withicons-kawaii:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:roller-coaster */
+    case RollerCoaster = 'withicons-kawaii:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:rolling-pin */
     case RollingPin = 'withicons-kawaii:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:rose-bouquet */
     case RoseBouquet = 'withicons-kawaii:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:rotate-3d */
+    case Rotate_3d = 'withicons-kawaii:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:rotate-ccw */
     case RotateCcw = 'withicons-kawaii:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:rss */
     case Rss = 'withicons-kawaii:rss';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:rugby */
+    case Rugby = 'withicons-kawaii:rugby';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:ruler */
     case Ruler = 'withicons-kawaii:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:scan-face */
     case ScanFace = 'withicons-kawaii:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:scan-line */
+    case ScanLine = 'withicons-kawaii:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:scan-qr-code */
+    case ScanQrCode = 'withicons-kawaii:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:scan-search */
     case ScanSearch = 'withicons-kawaii:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:screen-share */
     case ScreenShare = 'withicons-kawaii:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:screen-share-off */
+    case ScreenShareOff = 'withicons-kawaii:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:screwdriver */
     case Screwdriver = 'withicons-kawaii:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:send-horizontal */
     case SendHorizontal = 'withicons-kawaii:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:send-to-back */
+    case SendToBack = 'withicons-kawaii:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:server */
     case Server = 'withicons-kawaii:server';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:server-cog */
     case ServerCog = 'withicons-kawaii:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:server-crash */
+    case ServerCrash = 'withicons-kawaii:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:server-off */
     case ServerOff = 'withicons-kawaii:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shield-alert */
     case ShieldAlert = 'withicons-kawaii:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shield-ban */
+    case ShieldBan = 'withicons-kawaii:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shield-check */
     case ShieldCheck = 'withicons-kawaii:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-kawaii:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shield-half */
     case ShieldHalf = 'withicons-kawaii:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shirt */
     case Shirt = 'withicons-kawaii:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shoe */
+    case Shoe = 'withicons-kawaii:shoe';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shopping-bag */
     case ShoppingBag = 'withicons-kawaii:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-kawaii:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shopping-cart-x */
+    case ShoppingCartX = 'withicons-kawaii:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shovel */
     case Shovel = 'withicons-kawaii:shovel';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shower-head */
     case ShowerHead = 'withicons-kawaii:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shrimp */
+    case Shrimp = 'withicons-kawaii:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:shuffle */
     case Shuffle = 'withicons-kawaii:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:signal */
     case Signal = 'withicons-kawaii:signal';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:signal-high */
+    case SignalHigh = 'withicons-kawaii:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:signal-zero */
+    case SignalZero = 'withicons-kawaii:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:signature */
     case Signature = 'withicons-kawaii:signature';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:signpost */
     case Signpost = 'withicons-kawaii:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:sim-card */
+    case SimCard = 'withicons-kawaii:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:siren */
     case Siren = 'withicons-kawaii:siren';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:skateboard */
+    case Skateboard = 'withicons-kawaii:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:skip-back */
     case SkipBack = 'withicons-kawaii:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:sliders */
     case Sliders = 'withicons-kawaii:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-kawaii:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:smartphone */
     case Smartphone = 'withicons-kawaii:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:smartphone-charging */
     case SmartphoneCharging = 'withicons-kawaii:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:smartphone-lock */
+    case SmartphoneLock = 'withicons-kawaii:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:smartphone-message */
     case SmartphoneMessage = 'withicons-kawaii:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:smile-plus */
     case SmilePlus = 'withicons-kawaii:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:snail */
+    case Snail = 'withicons-kawaii:snail';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:snake */
+    case Snake = 'withicons-kawaii:snake';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:snow-globe */
     case SnowGlobe = 'withicons-kawaii:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:snowboard */
+    case Snowboard = 'withicons-kawaii:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:snowflake */
     case Snowflake = 'withicons-kawaii:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:split */
     case Split = 'withicons-kawaii:split';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:spray-can */
+    case SprayCan = 'withicons-kawaii:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:sprout */
     case Sprout = 'withicons-kawaii:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:square-minus */
     case SquareMinus = 'withicons-kawaii:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:square-play */
+    case SquarePlay = 'withicons-kawaii:square-play';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:square-plus */
     case SquarePlus = 'withicons-kawaii:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-kawaii:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:square-terminal */
     case SquareTerminal = 'withicons-kawaii:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:square-x */
     case SquareX = 'withicons-kawaii:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:squirrel */
+    case Squirrel = 'withicons-kawaii:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:stamp */
     case Stamp = 'withicons-kawaii:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:sun-moon */
     case SunMoon = 'withicons-kawaii:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:sun-snow */
+    case SunSnow = 'withicons-kawaii:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:sunrise */
     case Sunrise = 'withicons-kawaii:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:superscript */
     case Superscript = 'withicons-kawaii:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:surfboard */
+    case Surfboard = 'withicons-kawaii:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:surprised */
     case Surprised = 'withicons-kawaii:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:tablet */
     case Tablet = 'withicons-kawaii:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:tablet-smartphone */
+    case TabletSmartphone = 'withicons-kawaii:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:taco */
+    case Taco = 'withicons-kawaii:taco';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:tag */
     case Tag = 'withicons-kawaii:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:text-cursor-input */
     case TextCursorInput = 'withicons-kawaii:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:text-quote */
+    case TextQuote = 'withicons-kawaii:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:text-search */
     case TextSearch = 'withicons-kawaii:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:ticket */
     case Ticket = 'withicons-kawaii:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:ticket-check */
+    case TicketCheck = 'withicons-kawaii:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:ticket-percent */
     case TicketPercent = 'withicons-kawaii:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:tickets-plane */
+    case TicketsPlane = 'withicons-kawaii:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:timer */
     case Timer = 'withicons-kawaii:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:timer-reset */
     case TimerReset = 'withicons-kawaii:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:toaster */
+    case Toaster = 'withicons-kawaii:toaster';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:toggle */
     case Toggle = 'withicons-kawaii:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:toggle-right */
+    case ToggleRight = 'withicons-kawaii:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:toilet */
     case Toilet = 'withicons-kawaii:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:tornado */
     case Tornado = 'withicons-kawaii:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:tractor */
+    case Tractor = 'withicons-kawaii:tractor';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:traffic-cone */
     case TrafficCone = 'withicons-kawaii:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:train */
     case Train = 'withicons-kawaii:train';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:tram-front */
+    case TramFront = 'withicons-kawaii:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:trash */
     case Trash = 'withicons-kawaii:trash';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:trash-2 */
     case Trash_2 = 'withicons-kawaii:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:trash-x */
+    case TrashX = 'withicons-kawaii:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:tree-deciduous */
     case TreeDeciduous = 'withicons-kawaii:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:trending-up */
     case TrendingUp = 'withicons-kawaii:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:trending-up-down */
+    case TrendingUpDown = 'withicons-kawaii:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:triangle */
     case Triangle = 'withicons-kawaii:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:truck */
     case Truck = 'withicons-kawaii:truck';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:trumpet */
+    case Trumpet = 'withicons-kawaii:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:turtle */
     case Turtle = 'withicons-kawaii:turtle';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:tv */
     case Tv = 'withicons-kawaii:tv';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:tv-minimal */
+    case TvMinimal = 'withicons-kawaii:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:type */
     case Type = 'withicons-kawaii:type';
@@ -2800,11 +3355,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:umbrella */
     case Umbrella = 'withicons-kawaii:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:umbrella-off */
+    case UmbrellaOff = 'withicons-kawaii:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:underline */
     case Underline = 'withicons-kawaii:underline';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:undo */
     case Undo = 'withicons-kawaii:undo';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:undo-2 */
+    case Undo_2 = 'withicons-kawaii:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:ungroup */
     case Ungroup = 'withicons-kawaii:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:user-heart */
     case UserHeart = 'withicons-kawaii:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:user-key */
+    case UserKey = 'withicons-kawaii:user-key';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:user-lock */
     case UserLock = 'withicons-kawaii:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:user-round */
     case UserRound = 'withicons-kawaii:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:user-round-check */
+    case UserRoundCheck = 'withicons-kawaii:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:user-round-plus */
+    case UserRoundPlus = 'withicons-kawaii:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:user-search */
     case UserSearch = 'withicons-kawaii:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:users-round */
     case UsersRound = 'withicons-kawaii:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:users-x */
+    case UsersX = 'withicons-kawaii:users-x';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:utensils */
     case Utensils = 'withicons-kawaii:utensils';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:utensils-crossed */
     case UtensilsCrossed = 'withicons-kawaii:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:vacuum */
+    case Vacuum = 'withicons-kawaii:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:variable */
     case Variable = 'withicons-kawaii:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:video-plus */
     case VideoPlus = 'withicons-kawaii:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:violin */
+    case Violin = 'withicons-kawaii:violin';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:virus */
     case Virus = 'withicons-kawaii:virus';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:voicemail */
     case Voicemail = 'withicons-kawaii:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:volcano */
+    case Volcano = 'withicons-kawaii:volcano';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:volleyball */
     case Volleyball = 'withicons-kawaii:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:vr-headset */
     case VrHeadset = 'withicons-kawaii:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:walkie-talkie */
+    case WalkieTalkie = 'withicons-kawaii:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:wallet */
     case Wallet = 'withicons-kawaii:wallet';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:wallet-cards */
     case WalletCards = 'withicons-kawaii:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:wallet-minimal */
+    case WalletMinimal = 'withicons-kawaii:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:wand */
     case Wand = 'withicons-kawaii:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:water-balloon */
     case WaterBalloon = 'withicons-kawaii:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:watermelon */
+    case Watermelon = 'withicons-kawaii:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:waves */
     case Waves = 'withicons-kawaii:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsKawaii: string
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:weight */
     case Weight = 'withicons-kawaii:weight';
 
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:whale */
+    case Whale = 'withicons-kawaii:whale';
+
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:wheat */
     case Wheat = 'withicons-kawaii:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:whistle */
+    case Whistle = 'withicons-kawaii:whistle';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:wifi */
     case Wifi = 'withicons-kawaii:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsKawaii: string
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:workflow */
     case Workflow = 'withicons-kawaii:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:worm */
+    case Worm = 'withicons-kawaii:worm';
 
     /** @see https://icones.js.org/collection/withicons-kawaii?icon=withicons-kawaii:worried */
     case Worried = 'withicons-kawaii:worried';
